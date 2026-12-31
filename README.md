@@ -1,184 +1,139 @@
-<!-- 1. Hero / Developer Identity -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg" />
-    <img src="./assets/dark/hero.svg" alt="Pradeep Dasari — Red Pixel-Art Contribution-Grid Identity" width="100%" />
-  </picture>
+  <img src="./assets/hero.svg" alt="Pradeep Dasari — Developer. Problem solver. Builder." width="100%" />
 </p>
 
-<!-- 2. One-line professional introduction -->
 <p align="center">
-  <strong>CS undergraduate building clean frontend interfaces, practicing Java &amp; DSA (180 LeetCode solved), and contributing focused bug fixes to open source.</strong>
+  <sub>
+    <a href="#02--selected-work">Selected Work</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#01--about">About</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#03--technology">Technology</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#04--open-source">Open Source</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#05--activity">Activity</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#06--contact">Contact</a>
+  </sub>
 </p>
 
-<!-- 3. Quick navigation & contact links -->
+<br />
+
+---
+
+### `01 / ABOUT`
+
+I am a first-year Computer Science undergraduate pursuing a **B.Tech at Scaler School of Technology** alongside a parallel **BS degree at IIT Madras**.
+
+My work sits at the intersection of core fundamentals and practical execution: strengthening algorithmic thinking in **Java**, building clean, responsive interfaces on the web with **HTML5, CSS3, and JavaScript**, and learning how real production software evolves by reading and patching **open-source codebases**.
+
+I focus on small, deliberate improvements — shipping working projects, documenting what I solve, and keeping pull requests tightly scoped and tested.
+
+---
+
+### `02 / SELECTED WORK`
+
 <p align="center">
-  <a href="#-featured_projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#-open_source">Open Source</a> &nbsp;·&nbsp;
-  <a href="#-tech_stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#-github_stats">Stats</a> &nbsp;·&nbsp;
-  <a href="https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/pradeep2579/">LeetCode</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/pradeep-d-5a972244b/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:dasaripradeep579@gmail.com">Email</a>
+  <a href="https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio">
+    <img src="./assets/work-portfolio.svg" alt="01 — Pradeep_Dasari_portfolio" width="100%" />
+  </a>
+</p>
+
+<p>
+  <sub>
+    <b>Purpose:</b> Central engineering portfolio and 4-year B.Tech roadmap. &nbsp;·&nbsp;
+    <a href="https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/"><strong>Live Demo</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio"><strong>Repository</strong></a>
+  </sub>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio/tree/main/projects/typing-app">
+    <img src="./assets/work-typeflow.svg" alt="02 — TypeFlow Typing Speed Test" width="100%" />
+  </a>
+</p>
+
+<p>
+  <sub>
+    <b>Purpose:</b> Distraction-free typing practice with live WPM/CPM, accuracy tracking, theme toggle, and LocalStorage persistence. &nbsp;·&nbsp;
+    <a href="https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/projects/typing-app/"><strong>Live App</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio/tree/main/projects/typing-app"><strong>Source Code</strong></a>
+  </sub>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/Dasaripradeep000/Leetcode_Solutions">
+    <img src="./assets/work-leetcode.svg" alt="03 — Leetcode_Solutions (180 Solved in Java)" width="100%" />
+  </a>
+</p>
+
+<p>
+  <sub>
+    <b>Purpose:</b> Structured archive of 180 solved DSA problems in Java, synced via <code>stats.json</code>. &nbsp;·&nbsp;
+    <a href="https://github.com/Dasaripradeep000/Leetcode_Solutions"><strong>Repository</strong></a> &nbsp;·&nbsp;
+    <a href="https://leetcode.com/u/pradeep2579/"><strong>LeetCode Profile</strong></a>
+  </sub>
 </p>
 
 ---
 
-<!-- 4. About me -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/about.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/about.svg" />
-    <img src="./assets/dark/about.svg" alt="About Pradeep Dasari — Contribution Grid Matrix" width="100%" />
-  </picture>
+### `03 / TECHNOLOGY`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,git,github,vscode&theme=dark&perline=7" height="40" alt="Java, JavaScript, HTML5, CSS3, Git, GitHub, VS Code" />
 </p>
 
-<!-- 5. Current technical focus -->
-### `■ current_focus`
-
-- Writing clean, modular **Java** solutions to strengthen **Data Structures & Algorithms** fundamentals
-- Building responsive, accessible web interfaces with **HTML5, CSS3, and vanilla JavaScript (ES6+)**
-- Reading production open-source codebases (**TypeScript / JavaScript / Vue**) and shipping small, well-tested bug-fix PRs
-- Seeking **software / frontend / Java engineering internships** to learn inside strong engineering teams
+```text
+PROGRAMMING     Java  ·  JavaScript (ES6+)
+FRONTEND        HTML5  ·  CSS3  ·  JavaScript  ·  DOM Manipulation  ·  Three.js  ·  GSAP
+DEVELOPMENT     Git  ·  GitHub  ·  GitHub Pages  ·  VS Code  ·  Pull Request Workflows
+```
 
 ---
 
-<!-- 6. Featured projects -->
-### `■ featured_projects`
+### `04 / OPEN SOURCE`
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/projects.svg" />
-    <img src="./assets/dark/projects.svg" alt="Featured Original Projects — Portfolio, TypeFlow, LeetCode Solutions" width="100%" />
-  </picture>
-</p>
+Upstream pull requests submitted to production repositories. Listed strictly by live GitHub status — none claimed as merged unless actually merged.
 
-#### 1. `Pradeep_Dasari_portfolio` — Personal Developer Portfolio *(Original)*
-- **Problem & Purpose:** Gives recruiters and peers one structured place to review my B.Tech roadmap, technical skills, projects, and resume.
-- **Key Features:** Responsive data-driven layout, interactive project filtering, accessible modals, SEO metadata (Open Graph, JSON-LD, sitemap), and smooth Three.js/GSAP visual effects.
-- **Tech:** `HTML5` · `CSS3` · `JavaScript` · `Three.js` · `GSAP` · `GitHub Pages`
-- **Links:** [Live Demo](https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/) · [Repository](https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio)
+- **`grafana/dataviz`** — [`#1347`](https://github.com/grafana/dataviz/pull/1347) · **`OPEN`**  
+  *Problem:* Leading and trailing `null` samples were dropped from status-history X-axis bounds.  
+  *Change:* Added `sampleBounds` to `TimelineModel`, populated it from joined `times`, and updated `getSampleAxisBounds()`.  
+  *Validation:* 2 Jest suites passed (`43/43`), `tsc --noEmit` exit `0` · 4 files (`+54 / -11`).
 
-#### 2. `TypeFlow` — Minimal Typing Speed Test *(Original · inside portfolio repo)*
-- **Problem & Purpose:** Provides a distraction-free typing practice tool to measure speed and accuracy without clutter or account walls.
-- **Key Features:** Timed and word-count modes, live WPM/CPM and accuracy tracking, theme toggle, and persistent results via LocalStorage.
-- **Tech:** `HTML5` · `CSS3` · `JavaScript` · `DOM Manipulation` · `LocalStorage`
-- **Links:** [Live App](https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/projects/typing-app/) · [Source Code](https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio/tree/main/projects/typing-app)
+- **`grafana/dataviz`** — [`#1346`](https://github.com/grafana/dataviz/pull/1346) · **`OPEN`**  
+  *Problem:* Gauge panels drew an outer threshold band when `min === max` due to premature range expansion.  
+  *Change:* Checked equality in `resolveGaugeValues()` before expansion and returned `thresholds: []`.  
+  *Validation:* 2 Jest suites passed (`42/42`), `tsc --noEmit` exit `0` · 3 files (`+40 / -1`).
 
-#### 3. `Leetcode_Solutions` — Structured DSA Archive *(Original)*
-- **Problem & Purpose:** Tracks long-term algorithmic problem-solving consistency with readable Java solutions and topic organization.
-- **Key Features:** **180 solved problems** (`97` Easy · `77` Medium · `6` Hard) synced via `stats.json` across arrays, strings, binary search, sliding window, prefix sums, matrices, and backtracking.
-- **Tech:** `Java` · `Data Structures & Algorithms`
-- **Links:** [Repository](https://github.com/Dasaripradeep000/Leetcode_Solutions) · [LeetCode Profile](https://leetcode.com/u/pradeep2579/)
+- **`nextcloud/spreed`** — [`#21046`](https://github.com/nextcloud/spreed/pull/21046) · **`OPEN`**  
+  *Problem:* White play outline lacked contrast on bright video previews.  
+  *Change:* Added a semi-transparent dark circular backdrop matching existing preview buttons · 1 file (`+6 / -0`).
 
-> **Note on Forks:** [`dataviz`](https://github.com/Dasaripradeep000/dataviz) (fork of `grafana/dataviz`) and [`spreed`](https://github.com/Dasaripradeep000/spreed) (fork of `nextcloud/spreed`) are upstream forks maintained solely for submitting open-source pull requests — they are not original projects.
+<sub><i>Upstream forks (<a href="https://github.com/Dasaripradeep000/dataviz"><code>dataviz</code></a>, <a href="https://github.com/Dasaripradeep000/spreed"><code>spreed</code></a>) are maintained solely for these pull requests and are not original projects.</i></sub>
 
 ---
 
-<!-- 7. Technology stack -->
-### `■ tech_stack`
+### `05 / ACTIVITY`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cjs%2Chtml%2Ccss%2Cthreejs%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cjs%2Chtml%2Ccss%2Cthreejs%2Cgit%2Cgithub%2Cvscode&theme=light&perline=8" />
-    <img src="https://skillicons.dev/icons?i=java%2Cjs%2Chtml%2Ccss%2Cthreejs%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=8" height="46" alt="Java, JavaScript, HTML5, CSS3, Three.js, Git, GitHub, VS Code" />
-  </picture>
+  <img src="./assets/activity.svg" alt="Compact GitHub Activity &amp; 53-Week Contribution Calendar" width="100%" />
 </p>
 
-| Category | Verified Technologies |
-| :--- | :--- |
-| **Programming Languages** | Java · JavaScript (ES6+) |
-| **Frontend Development** | HTML5 · CSS3 · DOM Manipulation · Responsive Layouts · Three.js · GSAP |
-| **Web Technologies** | LocalStorage · Open Graph / SEO Metadata · Semantic HTML |
-| **Development Tools** | Git · VS Code · Pull Request & Code Review Workflows |
-| **Platforms** | GitHub · GitHub Pages · GitHub Actions · LeetCode |
+<sub><i>Metrics pulled directly from the GitHub GraphQL API.</i></sub>
 
 ---
 
-<!-- 8. Open-source contributions -->
-### `■ open_source`
+### `06 / CONTACT`
 
-Public pull requests submitted to upstream open-source repositories *(listed accurately by current GitHub status — none claimed as merged unless actually merged)*:
-
-| Repository | Pull Request | Problem Addressed &amp; Technical Change | Status |
-| :--- | :--- | :--- | :---: |
-| **`grafana/dataviz`** | [#1347](https://github.com/grafana/dataviz/pull/1347) | Leading/trailing `null` samples were dropped from status-history X-axis bounds. Added `sampleBounds` to `TimelineModel`, populated it from joined `times`, and updated `getSampleAxisBounds()` (+ unit tests, 4 files, +54/-11). | `Open` |
-| **`grafana/dataviz`** | [#1346](https://github.com/grafana/dataviz/pull/1346) | Gauge panels drew an outer threshold band when `min === max` because range expansion ran too early. Checked equality in `resolveGaugeValues()` before expansion and returned `thresholds: []` (+ unit tests, 3 files, +40/-1). | `Open` |
-| **`nextcloud/spreed`** | [#21046](https://github.com/nextcloud/spreed/pull/21046) | White video play icon lacked contrast on bright previews. Added a semi-transparent dark circular backdrop matching existing preview button styles (1 file, +6/-0). | `Open` |
-
-*Summary: **3** submitted pull requests (`0` merged · `3` open · `0` closed) · **0** public issues opened.*
-
----
-
-<!-- 9. GitHub statistics -->
-### `■ github_stats`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stats.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/stats.svg" />
-    <img src="./assets/dark/stats.svg" alt="Red GitHub Statistics Dashboard — 490 Contributions, 481 Commits, 15d Streak, 180 LeetCode" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/calendar.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/calendar.svg" />
-    <img src="./assets/dark/calendar.svg" alt="Full-Year Red GitHub Contribution Calendar" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub><i>All numbers come from a single generator script (<code>scripts/update-profile.mjs</code>) querying the GitHub GraphQL API and <code>Leetcode_Solutions/stats.json</code>, updated daily via GitHub Actions.</i></sub>
-</p>
-
----
-
-<!-- 10. Coding activity -->
-### `■ coding_activity`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/activity.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/activity.svg" />
-    <img src="./assets/dark/activity.svg" alt="Recent GitHub Activity and Commit Timeline" width="100%" />
-  </picture>
-</p>
-
-- **LeetCode:** [`pradeep2579`](https://leetcode.com/u/pradeep2579/) — **180** solved in Java (`97` Easy · `77` Medium · `6` Hard)
-- **GitHub:** [`Dasaripradeep000`](https://github.com/Dasaripradeep000) — **490** contributions (**481** commits, **3** open-source PRs, **15-day** active streak)
-
----
-
-<!-- 11. Learning and development journey -->
-### `■ journey`
-
-- **2026 — Academic Foundations:** Started B.Tech in Computer Science at **Scaler School of Technology** alongside a parallel BS degree at **IIT Madras**.
-- **Aug – Dec 2026 — Consistent Problem Solving:** Built a daily Java DSA habit reaching **180 LeetCode solutions** and **490 GitHub contributions**.
-- **Dec 2026 — Shipping & Open Source:** Deployed my personal portfolio and **TypeFlow** on GitHub Pages, and submitted my first 3 upstream bug-fix pull requests to **Grafana** and **Nextcloud**.
-
----
-
-<!-- 12. Contact and social links -->
-### `■ contact`
-
-<p align="center">
-  <a href="https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Dasaripradeep000">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/pradeep2579/">LeetCode</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/pradeep-d-5a972244b/">LinkedIn</a> &nbsp;·&nbsp;
+<p>
+  <a href="https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/">Portfolio</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Dasaripradeep000">GitHub</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/pradeep-d-5a972244b/">LinkedIn</a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:dasaripradeep579@gmail.com">dasaripradeep579@gmail.com</a>
 </p>
 
+<br />
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/footer.svg" />
-    <img src="./assets/dark/footer.svg" alt="Footer" width="100%" />
-  </picture>
+  <img src="./assets/footer.svg" alt="Pradeep Dasari" width="100%" />
 </p>

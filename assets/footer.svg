@@ -1,0 +1,8 @@
+<svg width="920" height="56" viewBox="0 0 920 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pradeep Dasari Signature">
+  <rect width="920" height="56" fill="#050505"/>
+  <line x1="0" y1="1" x2="920" y2="1" stroke="#242424"/>
+  <rect x="0" y="0" width="44" height="2" fill="#B83232"/>
+  <text x="0" y="32" fill="#F2F2F2" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Pradeep Dasari<tspan fill="#B83232">.</tspan></text>
+  <text x="112" y="32" fill="#666666" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">B.Tech @ Scaler SST  ·  BS @ IIT Madras  ·  India</text>
+  <text x="920" y="32" text-anchor="end" fill="#666666" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">Dasaripradeep000</text>
+</svg>
