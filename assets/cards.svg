@@ -1,4 +1,10 @@
 <svg width="920" height="240" viewBox="0 0 920 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured Dark Portfolio Cards">
+  <defs>
+    <filter id="titleShadow" x="-10%" y="-30%" width="130%" height="170%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.88"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#FF2038" flood-opacity="0.18"/>
+    </filter>
+  </defs>
   <!-- Card 1: Portfolio -->
   <rect x="0.5" y="0.5" width="294" height="239" rx="12" fill="#0D0D13" stroke="#252532"/>
   <rect x="0.5" y="0.5" width="294" height="3" rx="1.5" fill="#FF2038"/>
@@ -15,7 +21,7 @@
     <animate attributeName="r" values="8;13;8" dur="3s" repeatCount="indefinite"/>
   </circle>
   <text x="18" y="128" fill="#FF2038" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 // LIVE SITE</text>
-  <text x="18" y="156" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">Developer Portfolio</text>
+  <text x="18" y="156" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" filter="url(#titleShadow)">Developer Portfolio</text>
   <text x="18" y="179" fill="#B8B8C4" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Interactive B.Tech roadmap, modals,</text>
   <text x="18" y="196" fill="#7A7A8A" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">SEO metadata &amp; 3D Three.js polish.</text>
   <text x="18" y="222" fill="#7A7A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">HTML · CSS · JS · Three.js · GSAP</text>
@@ -35,7 +41,7 @@
     <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
   </rect>
   <text x="331" y="128" fill="#FF2038" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02 // WEB APP</text>
-  <text x="331" y="156" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">TypeFlow Typing Test</text>
+  <text x="331" y="156" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" filter="url(#titleShadow)">TypeFlow Typing Test</text>
   <text x="331" y="179" fill="#B8B8C4" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Distraction-free typing practice with</text>
   <text x="331" y="196" fill="#7A7A8A" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">live WPM/CPM &amp; LocalStorage history.</text>
   <text x="331" y="222" fill="#7A7A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">HTML · CSS · JS · LocalStorage</text>
@@ -52,7 +58,7 @@
   <rect x="782" y="78" width="96" height="8" fill="#FF2038"/>
   <rect x="878" y="78" width="8" height="8" rx="2" fill="#6E0D19"/>
   <text x="644" y="128" fill="#FF2038" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 // DSA ARCHIVE</text>
-  <text x="644" y="156" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">LeetCode Solutions</text>
+  <text x="644" y="156" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" filter="url(#titleShadow)">LeetCode Solutions</text>
   <text x="644" y="179" fill="#B8B8C4" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Structured Java solutions across core</text>
   <text x="644" y="196" fill="#7A7A8A" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">algorithms, synced via stats.json.</text>
   <text x="644" y="222" fill="#7A7A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">Java · DSA · LeetHub</text>

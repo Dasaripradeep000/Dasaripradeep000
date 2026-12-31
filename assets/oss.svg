@@ -1,30 +1,36 @@
 <svg width="920" height="162" viewBox="0 0 920 162" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open Source Pull Requests">
+  <defs>
+    <filter id="repoShadow" x="-10%" y="-30%" width="130%" height="170%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.88"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#FF2038" flood-opacity="0.22"/>
+    </filter>
+  </defs>
   <rect x="0.5" y="0.5" width="919" height="161" rx="12" fill="#0D0D13" stroke="#252532"/>
   <circle cx="24" cy="26" r="4" fill="#FF2038">
     <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="36" y="30" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1">OPEN_SOURCE_PRS</text>
+  <text x="36" y="30" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1" filter="url(#repoShadow)">OPEN_SOURCE_PRS</text>
   <text x="896" y="30" text-anchor="end" fill="#7A7A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">grafana/dataviz  ·  nextcloud/spreed</text>
   <line x1="18" y1="42" x2="902" y2="42" stroke="#252532"/>
 
   <!-- Row 1 -->
   <rect x="20" y="54" width="60" height="22" rx="4" fill="#2A0B10" stroke="#5E111B"/>
   <text x="50" y="69" text-anchor="middle" fill="#FF2038" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">OPEN</text>
-  <text x="94" y="69" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">grafana/dataviz#1347</text>
+  <text x="94" y="69" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" filter="url(#repoShadow)">grafana/dataviz#1347</text>
   <text x="292" y="69" fill="#B8B8C4" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Include leading &amp; trailing nulls in axis bounds</text>
   <text x="896" y="69" text-anchor="end" fill="#7A7A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">43/43 Jest · +54/-11</text>
 
   <!-- Row 2 -->
   <rect x="20" y="88" width="60" height="22" rx="4" fill="#2A0B10" stroke="#5E111B"/>
   <text x="50" y="103" text-anchor="middle" fill="#FF2038" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">OPEN</text>
-  <text x="94" y="103" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">grafana/dataviz#1346</text>
+  <text x="94" y="103" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" filter="url(#repoShadow)">grafana/dataviz#1346</text>
   <text x="292" y="103" fill="#B8B8C4" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Hide gauge threshold band when min === max</text>
   <text x="896" y="103" text-anchor="end" fill="#7A7A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">42/42 Jest · +40/-1</text>
 
   <!-- Row 3 -->
   <rect x="20" y="122" width="60" height="22" rx="4" fill="#2A0B10" stroke="#5E111B"/>
   <text x="50" y="137" text-anchor="middle" fill="#FF2038" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">OPEN</text>
-  <text x="94" y="137" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">nextcloud/spreed#21046</text>
+  <text x="94" y="137" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" filter="url(#repoShadow)">nextcloud/spreed#21046</text>
   <text x="292" y="137" fill="#B8B8C4" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Add dark circular backdrop to video play button</text>
   <text x="896" y="137" text-anchor="end" fill="#7A7A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">1 file · +6/-0</text>
 </svg>

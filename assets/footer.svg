@@ -1,4 +1,10 @@
 <svg width="920" height="66" viewBox="0 0 920 66" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer">
+  <defs>
+    <filter id="footerShadow" x="-10%" y="-40%" width="120%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.9"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#FF2038" flood-opacity="0.28"/>
+    </filter>
+  </defs>
   <rect x="0.5" y="0.5" width="919" height="65" rx="10" fill="#0D0D13" stroke="#252532"/>
   <g opacity="0.5"><rect x="28" y="12" width="12" height="6" rx="1.5" fill="#FF2038">
     <animate attributeName="height" values="6;22;6" dur="1.50s" repeatCount="indefinite"/>
@@ -81,5 +87,5 @@
   </rect><rect x="886" y="12" width="12" height="18" rx="1.5" fill="#2E1016">
     <animate attributeName="height" values="18;18;18" dur="2.34s" repeatCount="indefinite"/>
   </rect></g>
-  <text x="460" y="50" text-anchor="middle" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600">PRADEEP DASARI  ·  <tspan fill="#FF2038">OPEN TO INTERNSHIPS</tspan>  ·  dasaripradeep579@gmail.com</text>
+  <text x="460" y="50" text-anchor="middle" fill="#F8F8FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" filter="url(#footerShadow)">PRADEEP DASARI  ·  <tspan fill="#FF2038">OPEN TO INTERNSHIPS</tspan>  ·  dasaripradeep579@gmail.com</text>
 </svg>

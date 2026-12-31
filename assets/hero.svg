@@ -17,6 +17,14 @@
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
     </pattern>
+    <filter id="nameShadowWhite" x="-15%" y="-25%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.9"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#FFFFFF" flood-opacity="0.16"/>
+    </filter>
+    <filter id="nameShadowRed" x="-15%" y="-25%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000000" flood-opacity="0.92"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#FF2038" flood-opacity="0.48"/>
+    </filter>
   </defs>
 
   <rect x="0.5" y="0.5" width="919" height="339" rx="14" fill="#060609" stroke="#252532"/>
@@ -49,8 +57,8 @@
   </rect>
   <text x="886" y="59" text-anchor="end" fill="#FF2038" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">OPEN TO INTERNSHIPS</text>
 
-  <text x="324" y="128" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">PRADEEP</text>
-  <text x="324" y="188" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">DASARI<tspan fill="#FF2038">.</tspan></text>
+  <text x="324" y="128" fill="#F8F8FA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2" filter="url(#nameShadowWhite)">PRADEEP</text>
+  <text x="324" y="188" fill="#FF2038" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2" filter="url(#nameShadowRed)">DASARI<tspan fill="#F8F8FA">.</tspan></text>
 
   <!-- Animated Accent Rule -->
   <rect x="324" y="206" width="120" height="3" rx="1.5" fill="#FF2038">
