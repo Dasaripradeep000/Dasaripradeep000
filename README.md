@@ -20,9 +20,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,js,html,css,git,github,vscode&theme=dark&perline=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,js,html,css,git,github,vscode&theme=light&perline=7" />
-    <img src="https://skillicons.dev/icons?i=java,js,html,css,git,github,vscode&theme=dark&perline=7" height="48" alt="Java, JavaScript, HTML5, CSS3, Git, GitHub, VS Code" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cjs%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=7" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cjs%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvscode&theme=light&perline=7" />
+    <img src="https://skillicons.dev/icons?i=java%2Cjs%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=7" height="48" alt="Java, JavaScript, HTML5, CSS3, Git, GitHub, VS Code" />
   </picture>
 </p>
 
