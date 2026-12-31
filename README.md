@@ -21,8 +21,8 @@
 <br />
 
 <table>
-  <tr>
-    <td width="52%" valign="top">
+<tr>
+<td width="52%" valign="top">
 
 ### Selected Work
 
@@ -38,8 +38,8 @@ Distraction-free typing speed test with timed/word modes, live WPM/CPM, accuracy
 Structured archive of **180 solved DSA problems** in Java (`97` Easy · `77` Medium · `6` Hard), tracked via `stats.json`.  
 <sub>`Java` · `Data Structures & Algorithms`</sub>
 
-    </td>
-    <td width="48%" valign="top">
+</td>
+<td width="48%" valign="top">
 
 ### Open Source
 
@@ -62,8 +62,8 @@ Add dark circular backdrop to video play button on bright previews (`1 file`, `+
 3 open PRs · 2 original repos · 2 PR forks
 </samp>
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -71,7 +71,7 @@ Add dark circular backdrop to video play button on bright previews (`1 file`, `+
 </p>
 
 <details>
-<summary><samp>▸ technical details, pr notes &amp; toolkit</samp></summary>
+<summary><samp>technical details, pr notes &amp; toolkit</samp></summary>
 
 <br />
 
