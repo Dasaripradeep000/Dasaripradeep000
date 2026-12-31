@@ -1,0 +1,73 @@
+<svg width="920" height="388" viewBox="0 0 920 388" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="My Projects">
+  <defs>
+  <filter id="softShadow" x="-15%" y="-30%" width="140%" height="170%">
+    <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.88"/>
+  </filter>
+  <filter id="redNameShadow" x="-15%" y="-30%" width="140%" height="170%">
+    <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.92"/>
+    <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#DF3A49" flood-opacity="0.40"/>
+  </filter></defs>
+  <rect x="0.5" y="0.5" width="919" height="387" rx="14" fill="#08080A" stroke="#23232A"/>
+  
+  <g transform="translate(36, 25)">
+    <polygon points="8,0 13,0 5,25 0,25" fill="#DF3A49"/>
+    <polygon points="18,0 23,0 15,25 10,25" fill="#C22B3B"/>
+  </g>
+  <text x="72" y="46" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.5" filter="url(#softShadow)">My Projects</text>
+  <text x="72" y="67" fill="#787882" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Some of the things I've built...</text>
+  <text x="884" y="46" text-anchor="end" fill="#DF3A49" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">View all projects  →</text>
+
+  
+  <rect x="36" y="82" width="848" height="92" rx="10" fill="#111115" stroke="#23232A"/>
+  <!-- Left Mini Preview -->
+  <rect x="48" y="92" width="180" height="72" rx="6" fill="#08080A" stroke="#23232A"/>
+  <circle cx="62" cy="106" r="2.2" fill="#DF3A49"/><circle cx="70" cy="106" r="2.2" fill="#333"/>
+     <text x="62" y="128" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800">Pradeep</text>
+     <text x="62" y="142" fill="#DF3A49" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800">Dasari</text>
+     <circle cx="190" cy="128" r="20" fill="#C22B3B" opacity="0.85"/>
+     <circle cx="186" cy="124" r="10" fill="#18181D"/>
+     <path d="M168 152 Q188 134 210 152 Z" fill="#121216"/>
+  <!-- Center Text -->
+  <text x="248" y="110" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" filter="url(#softShadow)">Personal Portfolio</text>
+  <text x="248" y="128" fill="#787882" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">A sleek portfolio website to showcase my work and journey.</text>
+  <rect x="248" y="144" width="45" height="20" rx="4" fill="#1C1C22" stroke="#2B2B34"/><text x="270.6" y="158" text-anchor="middle" fill="#B4B4BE" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">HTML</text><rect x="299.2" y="144" width="38" height="20" rx="4" fill="#1C1C22" stroke="#2B2B34"/><text x="318.4" y="158" text-anchor="middle" fill="#B4B4BE" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">CSS</text><rect x="343.59999999999997" y="144" width="86" height="20" rx="4" fill="#1C1C22" stroke="#2B2B34"/><text x="386.6" y="158" text-anchor="middle" fill="#B4B4BE" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">JavaScript</text>
+  <!-- Right Action Links -->
+  <text x="866" y="122" text-anchor="end" fill="#DF3A49" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">View Repo  →</text>
+  <text x="866" y="143" text-anchor="end" fill="#DF3A49" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Live Demo  →</text>
+
+  
+  <rect x="36" y="186" width="848" height="92" rx="10" fill="#111115" stroke="#23232A"/>
+  <!-- Left Mini Preview -->
+  <rect x="48" y="196" width="180" height="72" rx="6" fill="#08080A" stroke="#23232A"/>
+  <text x="62" y="218" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800">TypeFlow</text>
+     <rect x="62" y="226" width="146" height="2" rx="1" fill="#23232A"/>
+     <rect x="62" y="226" width="92" height="2" rx="1" fill="#DF3A49"/>
+     <rect x="62" y="236" width="44" height="18" rx="3" fill="#14141A" stroke="#25252F"/>
+     <rect x="112" y="236" width="44" height="18" rx="3" fill="#14141A" stroke="#25252F"/>
+     <rect x="162" y="236" width="44" height="18" rx="3" fill="#14141A" stroke="#25252F"/>
+  <!-- Center Text -->
+  <text x="248" y="214" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" filter="url(#softShadow)">TypeFlow</text>
+  <text x="248" y="232" fill="#787882" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">A minimal, distraction-free typing speed test application.</text>
+  <rect x="248" y="248" width="45" height="20" rx="4" fill="#1C1C22" stroke="#2B2B34"/><text x="270.6" y="262" text-anchor="middle" fill="#B4B4BE" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">HTML</text><rect x="299.2" y="248" width="38" height="20" rx="4" fill="#1C1C22" stroke="#2B2B34"/><text x="318.4" y="262" text-anchor="middle" fill="#B4B4BE" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">CSS</text><rect x="343.59999999999997" y="248" width="86" height="20" rx="4" fill="#1C1C22" stroke="#2B2B34"/><text x="386.6" y="262" text-anchor="middle" fill="#B4B4BE" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">JavaScript</text>
+  <!-- Right Action Links -->
+  <text x="866" y="226" text-anchor="end" fill="#DF3A49" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">View Repo  →</text>
+  <text x="866" y="247" text-anchor="end" fill="#DF3A49" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Live Demo  →</text>
+
+  
+  <rect x="36" y="290" width="848" height="92" rx="10" fill="#111115" stroke="#23232A"/>
+  <!-- Left Mini Preview -->
+  <rect x="48" y="300" width="180" height="72" rx="6" fill="#08080A" stroke="#23232A"/>
+  <rect x="60" y="314" width="60" height="4" rx="2" fill="#DF3A49"/>
+     <rect x="68" y="324" width="110" height="3.5" rx="1.5" fill="#4A4A56"/>
+     <rect x="76" y="333" width="84" height="3.5" rx="1.5" fill="#32323C"/>
+     <rect x="68" y="342" width="124" height="3.5" rx="1.5" fill="#5E5E6E"/>
+     <rect x="76" y="351" width="62" height="3.5" rx="1.5" fill="#C22B3B"/>
+     <text x="216" y="356" text-anchor="end" fill="#DF3A49" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="700">180 AC</text>
+  <!-- Center Text -->
+  <text x="248" y="318" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" filter="url(#softShadow)">LeetCode Solutions</text>
+  <text x="248" y="336" fill="#787882" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">180 solved DSA problems in Java (97E · 77M · 6H).</text>
+  <rect x="248" y="352" width="45" height="20" rx="4" fill="#1C1C22" stroke="#2B2B34"/><text x="270.6" y="366" text-anchor="middle" fill="#B4B4BE" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">Java</text>
+  <!-- Right Action Links -->
+  <text x="866" y="341" text-anchor="end" fill="#DF3A49" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">View Repo  →</text>
+  
+</svg>

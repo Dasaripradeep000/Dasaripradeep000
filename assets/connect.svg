@@ -1,0 +1,22 @@
+<svg width="920" height="146" viewBox="0 0 920 146" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Let's Connect">
+  <defs>
+  <filter id="softShadow" x="-15%" y="-30%" width="140%" height="170%">
+    <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.88"/>
+  </filter>
+  <filter id="redNameShadow" x="-15%" y="-30%" width="140%" height="170%">
+    <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.92"/>
+    <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#DF3A49" flood-opacity="0.40"/>
+  </filter></defs>
+  <rect x="0.5" y="0.5" width="919" height="145" rx="14" fill="#08080A" stroke="#23232A"/>
+  
+  <g transform="translate(36, 23)">
+    <polygon points="8,0 13,0 5,25 0,25" fill="#DF3A49"/>
+    <polygon points="18,0 23,0 15,25 10,25" fill="#C22B3B"/>
+  </g>
+  <text x="72" y="44" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.5" filter="url(#softShadow)">Let's Connect</text>
+  <text x="72" y="65" fill="#787882" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Feel free to reach out!</text>
+  
+  <rect x="36" y="86" width="112" height="34" rx="8" fill="#111115" stroke="#23232A"/><text x="92" y="107" text-anchor="middle" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Portfolio</text><rect x="160" y="86" width="102" height="34" rx="8" fill="#111115" stroke="#23232A"/><text x="211" y="107" text-anchor="middle" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">GitHub</text><rect x="274" y="86" width="112" height="34" rx="8" fill="#111115" stroke="#23232A"/><text x="330" y="107" text-anchor="middle" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">LinkedIn</text><rect x="398" y="86" width="96" height="34" rx="8" fill="#111115" stroke="#23232A"/><text x="446" y="107" text-anchor="middle" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Email</text>
+  <!-- Tilted Crimson Handwritten Signature -->
+  <text x="876" y="106" text-anchor="end" fill="#DF3A49" font-family="'Segoe Script', 'Brush Script MT', 'Snell Roundhand', 'Apple Chancery', cursive" font-size="28" font-style="italic" transform="rotate(-8 810 100)" filter="url(#redNameShadow)">Pradeep Dasari</text>
+</svg>
