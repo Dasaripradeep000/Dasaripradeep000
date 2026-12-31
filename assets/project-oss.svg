@@ -1,0 +1,18 @@
+<svg width="465" height="205" viewBox="0 0 465 205" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Upstream PR Work">
+  <rect x="0.5" y="0.5" width="464" height="204" rx="10" fill="#0F0F13" stroke="#262630"/>
+  <rect x="0.5" y="0.5" width="464" height="3" rx="1.5" fill="#FF2E43" opacity="0.85"/>
+  <!-- Mini UI Preview Box -->
+  <rect x="310" y="22" width="133" height="82" rx="6" fill="#060608" stroke="#262630"/>
+  <circle cx="326" cy="40" r="5" fill="#FF2E43"/>
+   <rect x="338" y="37" width="86" height="6" rx="2" fill="#F5F5F7"/>
+   <text x="322" y="62" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">grafana/dataviz</text>
+   <text x="322" y="76" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9">#1347 · #1346 (Open)</text>
+   <text x="322" y="94" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">nextcloud/spreed</text>
+  <!-- Content -->
+  <text x="22" y="34" fill="#FF2E43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1">04 // OPEN SOURCE</text>
+  <text x="22" y="64" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Upstream PR Work</text>
+  <text x="22" y="96" fill="#C4C4CC" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Focused bug-fix pull requests submitted to</text>
+  <text x="22" y="114" fill="#80808C" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">production repos: Grafana &amp; Nextcloud.</text>
+  <line x1="22" y1="146" x2="443" y2="146" stroke="#262630"/>
+  <rect x="22" y="164" width="90" height="22" rx="4" fill="#16161C" stroke="#262630"/><text x="67.0" y="179" text-anchor="middle" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">TypeScript</text><rect x="120" y="164" width="90" height="22" rx="4" fill="#16161C" stroke="#262630"/><text x="165.0" y="179" text-anchor="middle" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">JavaScript</text><rect x="218" y="164" width="40" height="22" rx="4" fill="#16161C" stroke="#262630"/><text x="237.8" y="179" text-anchor="middle" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">Git</text><rect x="265.6" y="164" width="40" height="22" rx="4" fill="#16161C" stroke="#262630"/><text x="285.4" y="179" text-anchor="middle" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">PRs</text>
+</svg>

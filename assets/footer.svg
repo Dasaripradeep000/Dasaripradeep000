@@ -1,0 +1,6 @@
+<svg width="960" height="80" viewBox="0 0 960 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer">
+  <rect x="0.5" y="0.5" width="959" height="79" rx="10" fill="#0F0F13" stroke="#262630"/>
+  <rect x="280" y="0.5" width="400" height="2" rx="1" fill="#FF2E43"/>
+  <text x="480" y="36" text-anchor="middle" fill="#F5F5F7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">&lt;/&gt;  pradeep@github:~ $ exit 0</text>
+  <text x="480" y="57" text-anchor="middle" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">Pradeep Dasari  ·  B.Tech CS @ Scaler SST &amp; BS @ IIT Madras  ·  Building in public</text>
+</svg>

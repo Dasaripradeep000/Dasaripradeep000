@@ -1,0 +1,63 @@
+<svg width="960" height="240" viewBox="0 0 960 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Statistics Dashboard">
+  <!-- Left Panel -->
+  <rect x="0.5" y="0.5" width="538" height="239" rx="10" fill="#0F0F13" stroke="#262630"/>
+  <text x="24" y="34" fill="#FF2E43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="1.2">&gt; GITHUB_TELEMETRY</text>
+  <text x="514" y="34" text-anchor="end" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">@Dasaripradeep000</text>
+  <line x1="24" y1="44" x2="514" y2="44" stroke="#262630"/>
+  
+  <rect x="24" y="58" width="156" height="70" rx="7" fill="#16161C" stroke="#262630"/>
+  <rect x="24" y="58" width="3" height="70" rx="1.5" fill="#FF2E43"/>
+  <text x="38" y="79" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">TOTAL CONTRIBUTIONS</text>
+  <text x="38" y="104" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">464</text>
+  <text x="38" y="119" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Year 2026</text>
+  <rect x="192" y="58" width="156" height="70" rx="7" fill="#16161C" stroke="#262630"/>
+  <rect x="192" y="58" width="3" height="70" rx="1.5" fill="#FF2E43"/>
+  <text x="206" y="79" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">COMMITS (2026)</text>
+  <text x="206" y="104" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">455</text>
+  <text x="206" y="119" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">3 active repos</text>
+  <rect x="360" y="58" width="156" height="70" rx="7" fill="#16161C" stroke="#262630"/>
+  <rect x="360" y="58" width="3" height="70" rx="1.5" fill="#991B1B"/>
+  <text x="374" y="79" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">CURRENT STREAK</text>
+  <text x="374" y="104" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">15d</text>
+  <text x="374" y="119" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Active through Dec 31</text>
+  <rect x="24" y="140" width="156" height="70" rx="7" fill="#16161C" stroke="#262630"/>
+  <rect x="24" y="140" width="3" height="70" rx="1.5" fill="#991B1B"/>
+  <text x="38" y="161" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">LONGEST STREAK</text>
+  <text x="38" y="186" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">15d</text>
+  <text x="38" y="201" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Dec 17 – Dec 31</text>
+  <rect x="192" y="140" width="156" height="70" rx="7" fill="#16161C" stroke="#262630"/>
+  <rect x="192" y="140" width="3" height="70" rx="1.5" fill="#991B1B"/>
+  <text x="206" y="161" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">OPEN-SOURCE PRs</text>
+  <text x="206" y="186" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">3</text>
+  <text x="206" y="201" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Currently open</text>
+  <rect x="360" y="140" width="156" height="70" rx="7" fill="#16161C" stroke="#262630"/>
+  <rect x="360" y="140" width="3" height="70" rx="1.5" fill="#991B1B"/>
+  <text x="374" y="161" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">PUBLIC REPOS</text>
+  <text x="374" y="186" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">5</text>
+  <text x="374" y="201" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">2 orig · 2 forks · profile</text>
+
+  <!-- Right Panel -->
+  <rect x="552.5" y="0.5" width="407" height="239" rx="10" fill="#0F0F13" stroke="#262630"/>
+  <text x="576" y="34" fill="#FF2E43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="1.2">&gt; TOP_LANGUAGES</text>
+  <text x="932" y="34" text-anchor="end" fill="#80808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">ORIGINAL REPOS</text>
+  <line x1="576" y1="44" x2="932" y2="44" stroke="#262630"/>
+  <clipPath id="barClip"><rect x="576" y="74" width="356" height="12" rx="6"/></clipPath>
+  <rect x="576" y="74" width="356" height="12" rx="6" fill="#16161C"/>
+  <g clip-path="url(#barClip)"><rect x="576.0" y="74" width="168.8" height="12" fill="#FF2E43"/><rect x="744.8" y="74" width="76.0" height="12" fill="#D1D5DB"/><rect x="820.8" y="74" width="71.4" height="12" fill="#DC2626"/><rect x="892.2" y="74" width="39.4" height="12" fill="#991B1B"/><rect x="931.6" y="74" width="3.0" height="12" fill="#6B7280"/></g>
+  
+  <rect x="576" y="104" width="10" height="10" rx="2" fill="#FF2E43"/>
+  <text x="594" y="112" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">JavaScript</text>
+  <text x="932" y="112" text-anchor="end" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">47.4%</text>
+  <rect x="576" y="128" width="10" height="10" rx="2" fill="#D1D5DB"/>
+  <text x="594" y="136" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">CSS</text>
+  <text x="932" y="136" text-anchor="end" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">21.4%</text>
+  <rect x="576" y="152" width="10" height="10" rx="2" fill="#DC2626"/>
+  <text x="594" y="160" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Java</text>
+  <text x="932" y="160" text-anchor="end" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">20.1%</text>
+  <rect x="576" y="176" width="10" height="10" rx="2" fill="#991B1B"/>
+  <text x="594" y="184" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">HTML</text>
+  <text x="932" y="184" text-anchor="end" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">11.1%</text>
+  <rect x="576" y="200" width="10" height="10" rx="2" fill="#6B7280"/>
+  <text x="594" y="208" fill="#F5F5F7" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">C++</text>
+  <text x="932" y="208" text-anchor="end" fill="#C4C4CC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">0.1%</text>
+</svg>
