@@ -1,99 +1,68 @@
 <p align="center">
-  <img src="./assets/sig.svg" width="56" height="62" alt="Pradeep Dasari pixel mark" />
-</p>
-
-<h2 align="center">Pradeep Dasari</h2>
-
-<p align="center">
-  CS undergraduate building clean frontend interfaces, practicing Java &amp; DSA, and contributing focused bug fixes to open source.<br />
-  <sub>B.Tech @ <strong>Scaler School of Technology</strong> &nbsp;·&nbsp; Parallel BS @ <strong>IIT Madras</strong> &nbsp;·&nbsp; India</sub>
+  <img src="./assets/header.svg" alt="Pradeep Dasari — Software Developer" width="100%" />
 </p>
 
 <p align="center">
   <samp>
-    <a href="https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/">portfolio</a> .
-    <a href="https://leetcode.com/u/pradeep2579/">leetcode</a> .
-    <a href="https://www.linkedin.com/in/pradeep-d-5a972244b/">linkedin</a> .
+    <a href="https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/">portfolio</a> &nbsp;·&nbsp;
+    <a href="https://leetcode.com/u/pradeep2579/">leetcode</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/pradeep-d-5a972244b/">linkedin</a> &nbsp;·&nbsp;
     <a href="mailto:dasaripradeep579@gmail.com">email</a>
   </samp>
 </p>
 
-<br />
-
-<table>
-<tr>
-<td width="52%" valign="top">
+---
 
 ### Selected Work
 
-**[Pradeep_Dasari_portfolio](https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio)** &nbsp;<sub>[live](https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/)</sub>  
-Responsive, data-driven portfolio with interactive filtering, accessible modals, SEO metadata, and Three.js/GSAP polish.  
-<sub>`HTML5` · `CSS3` · `JavaScript` · `Three.js` · `GSAP`</sub>
+**→ [Pradeep_Dasari_portfolio](https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio)** &nbsp;·&nbsp; [Live Site](https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/)  
+Personal developer portfolio and 4-year B.Tech roadmap with interactive filtering, accessible modals, SEO metadata (Open Graph, JSON-LD, sitemap), and Three.js / GSAP polish.  
+<sub>`HTML5` · `CSS3` · `JavaScript` · `Three.js` · `GSAP` · `GitHub Pages`</sub>
 
-**[TypeFlow](https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio/tree/main/projects/typing-app)** &nbsp;<sub>[live](https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/projects/typing-app/)</sub>  
-Distraction-free typing speed test with timed/word modes, live WPM/CPM, accuracy tracking, and LocalStorage persistence.  
-<sub>`HTML5` · `CSS3` · `JavaScript` · `DOM` · `LocalStorage`</sub>
+**→ [TypeFlow — Typing Speed Test](https://github.com/Dasaripradeep000/Pradeep_Dasari_portfolio/tree/main/projects/typing-app)** &nbsp;·&nbsp; [Live App](https://dasaripradeep000.github.io/Pradeep_Dasari_portfolio/projects/typing-app/)  
+Minimal, distraction-free typing platform with timed and word-count modes, live WPM/CPM and accuracy tracking, theme toggle, and LocalStorage persistence.  
+<sub>`HTML5` · `CSS3` · `JavaScript` · `DOM Manipulation` · `LocalStorage`</sub>
 
-**[Leetcode_Solutions](https://github.com/Dasaripradeep000/Leetcode_Solutions)** &nbsp;<sub>[profile](https://leetcode.com/u/pradeep2579/)</sub>  
-Structured archive of **180 solved DSA problems** in Java (`97` Easy · `77` Medium · `6` Hard), tracked via `stats.json`.  
-<sub>`Java` · `Data Structures & Algorithms`</sub>
-
-</td>
-<td width="48%" valign="top">
-
-### Open Source
-
-**[grafana/dataviz#1347](https://github.com/grafana/dataviz/pull/1347)** · `open`  
-Include leading and trailing nulls in status-history axis bounds (`4 files`, `+54 / -11`, 43/43 Jest tests).
-
-**[grafana/dataviz#1346](https://github.com/grafana/dataviz/pull/1346)** · `open`  
-Hide gauge threshold band when `min === max` (`3 files`, `+40 / -1`, 42/42 Jest tests).
-
-**[nextcloud/spreed#21046](https://github.com/nextcloud/spreed/pull/21046)** · `open`  
-Add dark circular backdrop to video play button on bright previews (`1 file`, `+6 / -0`).
+**→ [Leetcode_Solutions](https://github.com/Dasaripradeep000/Leetcode_Solutions)** &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/pradeep2579/)  
+Structured Java archive of **180 solved DSA problems** (`97` Easy · `77` Medium · `6` Hard) across arrays, strings, binary search, sliding window, prefix sums, matrices, and backtracking.  
+<sub>`Java` · `Data Structures & Algorithms` · `stats.json`</sub>
 
 ---
 
-### Snapshot
+### Open Source
 
-<samp>
-491 contributions · 482 commits<br />
-15d active streak · 180 leetcode (java)<br />
-3 open PRs · 2 original repos · 2 PR forks
-</samp>
+Upstream pull requests submitted to production repositories (listed strictly by live GitHub status):
 
-</td>
-</tr>
-</table>
+| Repository | Pull Request | Technical Summary | Status |
+| :--- | :--- | :--- | :---: |
+| **`grafana/dataviz`** | [#1347](https://github.com/grafana/dataviz/pull/1347) | Preserved leading/trailing `null` samples in status-history X-axis bounds via `sampleBounds` (`4 files`, `+54/-11`, `43/43` Jest tests, `tsc` pass) | `open` |
+| **`grafana/dataviz`** | [#1346](https://github.com/grafana/dataviz/pull/1346) | Hid gauge threshold band when `min === max` before range expansion (`3 files`, `+40/-1`, `42/42` Jest tests, `tsc` pass) | `open` |
+| **`nextcloud/spreed`** | [#21046](https://github.com/nextcloud/spreed/pull/21046) | Added semi-transparent dark circular backdrop to video play button for bright preview contrast (`1 file`, `+6/-0`) | `open` |
+
+<sub>Upstream forks (<a href="https://github.com/Dasaripradeep000/dataviz"><code>dataviz</code></a>, <a href="https://github.com/Dasaripradeep000/spreed"><code>spreed</code></a>) are maintained solely for these pull requests, not as original projects.</sub>
+
+---
+
+### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,git,github,vscode&theme=dark&perline=7" height="26" alt="Java, JavaScript, HTML5, CSS3, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,git,github,vscode&theme=dark&perline=7" height="34" alt="Java, JavaScript, HTML5, CSS3, Git, GitHub, VS Code" />
 </p>
 
-<details>
-<summary><samp>technical details, pr notes &amp; toolkit</samp></summary>
+<p align="center">
+  <sub><b>Languages:</b> Java · JavaScript (ES6+) &nbsp;&nbsp;|&nbsp;&nbsp; <b>Frontend:</b> HTML5 · CSS3 · DOM · Three.js · GSAP &nbsp;&nbsp;|&nbsp;&nbsp; <b>Tools:</b> Git · GitHub · GitHub Pages · VS Code</sub>
+</p>
 
-<br />
+---
 
-| Area | Verified Technologies |
-| :--- | :--- |
-| **Programming** | Java, JavaScript (ES6+) |
-| **Frontend** | HTML5, CSS3, DOM Manipulation, Responsive Layouts, Three.js, GSAP |
-| **Web** | LocalStorage, Semantic HTML, Open Graph / SEO Metadata |
-| **Tools &amp; Platforms** | Git, GitHub, GitHub Pages, VS Code, Pull Request Workflows |
+### Activity
 
-**Pull request notes (all currently `open`, none claimed as merged):**
-
-- **[grafana/dataviz#1347](https://github.com/grafana/dataviz/pull/1347):** Added `sampleBounds` to `TimelineModel`, populated it from joined `times`, and updated `getSampleAxisBounds()` so leading/trailing `null` samples remain in X-axis bounds. Validation: 2 Jest suites (`43/43`), `tsc --noEmit` exit `0`.
-- **[grafana/dataviz#1346](https://github.com/grafana/dataviz/pull/1346):** Checked `(display.field.min ?? DEFAULT_MIN) === (display.field.max ?? DEFAULT_MAX)` inside `resolveGaugeValues()` before range expansion and returned `thresholds: []`. Validation: 2 Jest suites (`42/42`), `tsc --noEmit` exit `0`.
-- **[nextcloud/spreed#21046](https://github.com/nextcloud/spreed/pull/21046):** Added a semi-transparent dark circular backdrop behind the white play outline icon to improve contrast on bright video previews.
-
-**Fork note:** [`dataviz`](https://github.com/Dasaripradeep000/dataviz) and [`spreed`](https://github.com/Dasaripradeep000/spreed) are upstream forks maintained solely for these pull requests, not original projects.
-
-</details>
+<p align="center">
+  <img src="./assets/heatmap.svg" alt="495 contributions, 486 commits, 15d streak, 180 LeetCode, 3 open PRs" width="100%" />
+</p>
 
 <br />
 
 <p align="center">
-  <samp><sub>open to software, frontend &amp; java internships · <a href="mailto:dasaripradeep579@gmail.com">dasaripradeep579@gmail.com</a></sub></samp>
+  <samp><sub>open to software, frontend &amp; java internships &nbsp;·&nbsp; <a href="mailto:dasaripradeep579@gmail.com">dasaripradeep579@gmail.com</a></sub></samp>
 </p>
