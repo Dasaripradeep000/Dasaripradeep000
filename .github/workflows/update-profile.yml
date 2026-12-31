@@ -1,0 +1,39 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    # Runs once daily at 00:15 UTC to keep SVG telemetry consistent without noisy commits
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Refresh dark & light SVG stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-profile.mjs
+
+      - name: Commit only if SVG assets changed
+        run: |
+          if git diff --quiet assets/; then
+            echo "No stat changes detected — skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore(stats): refresh contribution & LeetCode SVGs"
+          git push
